@@ -1,0 +1,8 @@
+version: '3.9'
+services:
+  product:
+    image: MLAPI:1.0
+    build: .
+    ports:
+      - "8080:8080"
+

@@ -1,0 +1,6 @@
+@MICRO.MERCADOLIBRE.PRODUCT_HostAddress = http://localhost:5215
+
+GET {{MICRO.MERCADOLIBRE.PRODUCT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
