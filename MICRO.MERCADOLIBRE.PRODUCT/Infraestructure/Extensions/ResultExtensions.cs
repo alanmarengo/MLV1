@@ -15,6 +15,7 @@ public static class ResultExtensions
     { HttpMethods.Delete, value => TypedResults.Accepted(string.Empty, value) },
 };
 
+    //TODO : Delete problem case
     public static IResult ToHttpResult<T>(this Result<T> result, HttpContext context)
     {
         if (result.IsFailed)
